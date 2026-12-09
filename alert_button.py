@@ -1,4 +1,3 @@
-cat > alert_button.py << 'EOF'
 import time
 import RPi.GPIO as GPIO
 GPIO.setmode(GPIO.BOARD)
