@@ -1,3 +1,4 @@
+cat > alert_button.py << 'EOF'
 import time
 import RPi.GPIO as GPIO
 GPIO.setmode(GPIO.BOARD)
@@ -17,3 +18,4 @@ try:
 except KeyboardInterrupt:
     print("\nMonitoring stopped.")
     GPIO.cleanup()
+EOF
